@@ -128,8 +128,6 @@ What would any tyrannical regime possessing weapons of mass destruction think vi
 
 That is why this indulgence has to stop. Because it is dangerous. It is dangerous if such regimes disbelieve us.
 
-Advertisement
-
 Dangerous if they think they can use our weakness, our hesitation, even the natural urges of our democracy towards peace, against us.
 
 Dangerous because one day they will mistake our innate revulsion against war for permanent incapacity; when in fact, pushed to the limit, we will act. But then when we act, after years of pretence, the action will have to be harder, bigger, more total in its impact. Iraq is not the only regime with weapons of mass destruction. But back away now from this confrontation and future conflicts will be infinitely worse and more devastating.
@@ -143,8 +141,6 @@ But it wasn't clear at the time. In fact at the time, many people thought such a
 "Be glad in your hearts. Give thanks to your God. People of Britain, your children are safe. Your husbands and your sons will not march to war. Peace is a victory for all mankind. And now let us go back to our own affairs. We have had enough of those menaces, conjured up from the continent to confuse us."
 
 Naturally should Hitler appear again in the same form, we would know what to do. But the point is that history doesn't declare the future to us so plainly. Each time is different and the present must be judged without the benefit of hindsight.
-
-Advertisement
 
 So let me explain the nature of this threat as I see it.
 
@@ -165,8 +161,6 @@ We all know that there are terrorist cells now operating in most major countries
 The purpose of terrorism lies not just in the violent act itself. It is in producing terror. It sets out to inflame, to divide, to produce consequences which they then use to justify further terror.
 
 Round the world it now poisons the chances of political progress: in the Middle East; in Kashmir; in Chechnya; in Africa.
-
-Advertisement
 
 The removal of the Taliban in Afghanistan dealt it a blow. But it has not gone away.
 
